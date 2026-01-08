@@ -44,26 +44,26 @@ public class Main {
         var boxer1 = 78.2;
         var boxer2 = 82.7;
         System.out.println("Масса одного боксера " + boxer1);
-        System.out.println("Масса одного боксера " + boxer2);
+        System.out.println("Масса второго боксера " + boxer2);
         var weight = boxer1 + boxer2;
         System.out.println("общяя масса боксёров " + weight);
         var difference = boxer2 - boxer1;
         System.out.println("разница между массами " + difference);
         System.out.println("задание 7");
-        var remainder = boxer2 / boxer1;
+        var remainder = boxer2 % boxer1;
         System.out.println(remainder);
         System.out.println("задание 8");
-        var watch = 640;
+        var allWorkingHours = 640;
         var openingHours = 8;
         var employees = 640 / 8;
-        System.out.println(watch);
+        System.out.println(allWorkingHours);
         System.out.println(openingHours);
         System.out.println(employees);
         System.out.println("Всего работников в компании - " + employees + " человек");
         employees = employees + 94;
         System.out.println(employees);
-        watch = 174 * 8;
-        System.out.println("Если в компании работает " + employees + " человек, то всего " + watch + " часов работы может быть поделено между сотрудниками");
+        allWorkingHours = employees * 8;
+        System.out.println("Если в компании работает " + employees + " человек, то всего " + allWorkingHours + " часов работы может быть поделено между сотрудниками");
 
 
 
